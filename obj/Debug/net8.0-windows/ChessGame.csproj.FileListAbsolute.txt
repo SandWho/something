@@ -1,0 +1,6 @@
+C:\Users\sandh\Desktop\New folder\College stuff\Semester 3\Object Oriented Programming\Project\ChessGame\ChessGame\obj\Debug\net8.0-windows\ChessGame.Forms.MainForm.resources
+C:\Users\sandh\Desktop\New folder\College stuff\Semester 3\Object Oriented Programming\Project\ChessGame\ChessGame\obj\Debug\net8.0-windows\ChessGame.csproj.GenerateResource.cache
+C:\Users\sandh\Desktop\New folder\College stuff\Semester 3\Object Oriented Programming\Project\ChessGame\ChessGame\obj\Debug\net8.0-windows\ChessGame.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sandh\Desktop\New folder\College stuff\Semester 3\Object Oriented Programming\Project\ChessGame\ChessGame\obj\Debug\net8.0-windows\ChessGame.AssemblyInfoInputs.cache
+C:\Users\sandh\Desktop\New folder\College stuff\Semester 3\Object Oriented Programming\Project\ChessGame\ChessGame\obj\Debug\net8.0-windows\ChessGame.AssemblyInfo.cs
+C:\Users\sandh\Desktop\New folder\College stuff\Semester 3\Object Oriented Programming\Project\ChessGame\ChessGame\obj\Debug\net8.0-windows\ChessGame.csproj.CoreCompileInputs.cache
